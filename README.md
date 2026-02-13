@@ -1,10 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Advanced Dropdown App
 
-## Getting Started
+This is a Next.js
+ project bootstrapped with create-next-app
+ and features an advanced dropdown component with multi-select, search, and virtualized rendering for large datasets.
 
-First, run the development server:
+Getting Started
 
-```bash
+First, install dependencies and run the development server:
+
+# Install dependencies
+npm install
+# or
+yarn install
+# or
+pnpm install
+
+# Run development server
 npm run dev
 # or
 yarn dev
@@ -12,25 +23,66 @@ yarn dev
 pnpm dev
 # or
 bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open http://localhost:3000
+ with your browser to see the result.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+You can start editing the page by modifying app/page.tsx or components/select/DropDown.tsx. The dropdown component auto-updates as you edit the files.
 
-## Learn More
+Required Packages
 
-To learn more about Next.js, take a look at the following resources:
+This project uses the following main packages:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+React & Next.js: Framework and rendering.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+TypeScript: Type safety.
 
-## Deploy on Vercel
+TailwindCSS: Utility-first styling.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+@headlessui/react: Accessible unstyled UI components (Listbox).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+lucide-react: Icons for dropdown and check marks.
+
+@tanstack/react-virtual: Virtualized list for high-performance rendering.
+
+You can install them manually if needed:
+
+npm install next react react-dom typescript tailwindcss @headlessui/react lucide-react @tanstack/react-virtual
+# or using yarn
+yarn add next react react-dom typescript tailwindcss @headlessui/react lucide-react @tanstack/react-virtual
+
+Features
+
+Multi-Select: Select multiple items at once.
+
+Searchable Dropdown: Filter items as you type.
+
+Select / Deselect All: Quickly select or clear all visible items.
+
+Virtualized List: Efficient rendering for thousands of items.
+
+Accessible: Built using Headless UI
+ for accessibility.
+
+Custom Styling: TailwindCSS and CSS variables for easy theming.
+
+Learn More
+
+To learn more about the libraries used in this project, check out the following resources:
+
+Next.js Documentation
+
+TailwindCSS Documentation
+
+Headless UI
+
+TanStack Virtual
+
+Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the Vercel Platform
+.
+
+Check out Next.js deployment documentation
+ for more details.
